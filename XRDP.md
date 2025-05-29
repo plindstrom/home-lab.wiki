@@ -1,5 +1,3 @@
-# XRDP
-
 RDP server for accessing a desktop environment remotely.
 
 * [Installation](#installation)
