@@ -1,4 +1,4 @@
-The Baseline Linux role contains playbooks used for OS configuration and management of new and existing Linux servers.
+The Baseline Linux Ansible Role is used for OS configuration and management of new and existing Linux servers.
 
 # Update
 
