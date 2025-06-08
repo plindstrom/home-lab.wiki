@@ -3,7 +3,7 @@ RDP server for accessing a desktop environment remotely.
 * [Installation](#installation)
 * [More information](#more-information)
 
-## Installation
+# Installation
 
 Run commands to install XRDP:
 
@@ -34,7 +34,7 @@ Copy into startwm.sh for Classic GNOME and MATE desktop environments:
 #!/bin/sh
 
 # GNOME Classic
-env GNOME_SHELL_SESSION_MODE=classic dbus-launch --exit-with-session /usr/bin/gnome-session
+# env GNOME_SHELL_SESSION_MODE=classic dbus-launch --exit-with-session /usr/bin/gnome-session
 
 # MATE
 unset DBUS_SESSION_BUS_ADDRESS
@@ -49,7 +49,7 @@ chmod 755 startwm.sh
 
 Installation complete.
 
-## More information
+# More information
 
 Sources:
 
