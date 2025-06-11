@@ -7,4 +7,5 @@ This wiki includes information about the Ansible automation contained within the
 
 # Manual Tasks
 * [Nginx Proxy Manager (NPM)](https://github.com/plindstrom/home-lab/wiki/Nginx-Proxy-Manager-(NPM)) - Install and configure the NPM reverse proxy.
+* [Podman](https://github.com/plindstrom/home-lab/wiki/Podman) - Install and configure Podman.
 * [XRDP](https://github.com/plindstrom/home-lab/wiki/XRDP) - Install and configure the XRDP server.
