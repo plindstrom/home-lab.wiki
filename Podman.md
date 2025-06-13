@@ -1,4 +1,7 @@
-Run and manage Docker containers.
+Run and manage containers.
+
+* [Installation](#installation)
+* [Helpful commands](#helpful-commands)
 
 # Installation
 
@@ -21,7 +24,7 @@ Enable and start the service:
 sudo systemctl enable podman.socket
 sudo systemctl start podman.socket
 ```
-# Helpful Commands
+# Helpful commands
 
 List running containers:
 
