@@ -5,7 +5,7 @@ Reverse proxy hosts on the home lab network with SSL.  NPM runs in a container u
 
 # Installation
 
-The assumption is that Podman is installed at this point.
+The assumption is that [Podman is installed](https://github.com/plindstrom/home-lab/wiki/Podman#installation) at this point.
 
 Create directories for NPM container:
 
